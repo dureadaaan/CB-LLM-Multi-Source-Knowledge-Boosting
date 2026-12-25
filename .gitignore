@@ -1,0 +1,13 @@
+Final_Arch/CB-LLM_checkpoint/qlora_adapter/
+Final_Arch/CB-LLM_checkpoint/cache/
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.npy
+Channel_A/results/intermediate/index.json
+cbllm_v3/
+hf_cache/
+.ipynb_checkpoints/
+__pycache__/
+.env

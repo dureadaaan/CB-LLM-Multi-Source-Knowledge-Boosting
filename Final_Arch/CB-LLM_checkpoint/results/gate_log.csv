@@ -1,0 +1,501 @@
+id,qtype,gate_raw,gate_valid,gate_action,gate_channel,hop2_mode,n_passages,n_facts,gate_used
+5ae143ed55429920d5234360,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sergei Aleksandrovich Tokarev"",""relation"":""university""}",True,retrieve,structured,bridge,5,2,True
+5abc19705542993a06baf86e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Carice van Houten"",""relation"":""heritage""}",True,retrieve,structured,bridge,5,2,True
+5ac3e0f7554299194317388b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""American Beauty (1927 film)"",""relation"":""stars""}",True,retrieve,structured,bridge,5,2,True
+5ae518655542993aec5ec139,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Florida Senate"",""relation"":""number of members""}",True,retrieve,structured,bridge,5,2,True
+5ab985eb554299131ca42360,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""number of species in Greyia vs Calibanus""}",True,retrieve,dense,entity,5,2,False
+5a8753d95542994846c1cd63,yesno,"{""action"":""retrieve"",""channel"":""dense"",""query"":""John Updike and Tom Clancy bestselling novels count""}",True,retrieve,dense,entity,5,2,False
+5ab97d0a5542996be202051e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""John André"",""relation"":""reason for hanging""}",True,retrieve,structured,bridge,5,1,True
+5adef1b35542993a75d263af,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Penélope Cruz"",""relation"":""Mexican and American film actress""}",True,retrieve,structured,bridge,5,1,True
+5a73b55855429978a71e9086,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gatwick Airport"",""relation"":""ranked as the 8th busiest airport in Europe""}",True,retrieve,structured,bridge,5,3,True
+5ae80919554299540e5a56f6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cairnburgh Castle"",""relation"":""characterized as one of the most isolated fortifications in Britain by""}",True,retrieve,structured,bridge,5,1,True
+5ae361605542994393b9e69b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""US Naval Submarine Base New London"",""relation"":""also known as""}",True,retrieve,structured,bridge,5,1,True
+5ac3a76e554299741d48a2be,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""U2"",""relation"":""song release date""}",True,retrieve,structured,entity,5,3,True
+5a7557d75542992d0ec05f68,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Laurie Metcalf"",""relation"":""other notable roles""}",True,retrieve,structured,bridge,5,1,True
+5a8d12ca5542994ba4e3dbe2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Fly540"",""relation"":""headquarters city""}",True,retrieve,structured,bridge,5,1,True
+5ab7f6d35542993667794070,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Australian specialist electronic music magazine avant-rock experimental sound art experimental hip hop""}",True,retrieve,dense,bridge,5,1,True
+5ac3d9135542995c82c4ac4c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Nelson, New Hampshire"",""relation"":""population""}",True,retrieve,structured,bridge,5,1,True
+5ae129115542990adbacf722,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Francis McPeake 1st"",""relation"":""song written for""}",True,retrieve,structured,bridge,5,1,True
+5a86769c5542994775f60776,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kurt Vonnegut"",""relation"":""1969 satire novel""}",True,retrieve,structured,bridge,5,1,True
+5ab31864554299233954ff06,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Apratim Majumdar"",""relation"":""class of instrument played""}",True,retrieve,structured,bridge,5,2,True
+5a7b1023554299042af8f6c2,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Walt Disney Productions"",""relation"":""first produced movie""}",True,retrieve,structured,entity,5,2,True
+5ac19f405542991316484b5b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Pandikona"",""relation"":""kind of animal""}",True,retrieve,structured,bridge,5,1,True
+5ae382ee5542992e3233c430,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Carl von Clausewitz type of realism""}",True,retrieve,dense,bridge,5,2,True
+5adcdf455542994ed6169c11,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hawker Hurricane"",""relation"":""operational unit""}",True,retrieve,structured,bridge,5,2,True
+5ac35a7e554299741d48a257,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Norwegians"",""relation"":""language spoken""}",True,retrieve,structured,bridge,5,2,True
+5ab2659e554299340b5254b2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sasanian Empire"",""relation"":""preceding empire""}",True,retrieve,structured,bridge,5,2,True
+5adcbb815542994ed6169bde,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Escondido California brewery""}",True,retrieve,dense,bridge,5,0,True
+5a74f8bd5542993748c8976a,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tim Cluess"",""relation"":""tenure as head coach""}",True,retrieve,structured,entity,5,1,True
+5ade25ed5542997c77aded70,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Nicholas II of Russia"",""relation"":""abdication context""}",True,retrieve,structured,bridge,5,2,True
+5a78ae8b5542990784727730,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Atwater"",""relation"":""distance from Sacramento""}",True,retrieve,structured,bridge,5,2,True
+5ae12a4b55429920d52342df,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Logar Province"",""relation"":""capital""}",True,retrieve,structured,bridge,5,1,True
+5ae22eae554299495565da30,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Randolph, New Hampshire"",""relation"":""2010 population""}",True,retrieve,structured,bridge,5,1,True
+5ab6aa4c55429953192ad359,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Apollo 14 Command Module"",""relation"":""nickname""}",True,retrieve,structured,bridge,5,1,True
+5adf3e835542993a75d26442,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Marvel Comics"",""relation"":""comic series involving Nick Fury and Baron von Strucker""}",True,retrieve,structured,bridge,5,0,True
+5a8ee3a755429917b4a5be02,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Bing Crosby"",""relation"":""voice type""}",True,retrieve,structured,bridge,5,0,True
+5ac0dcf25542996f0d89cc2c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Koch family"",""relation"":""book about""}",True,retrieve,structured,bridge,5,1,True
+5a7e618155429949594199b0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Albany County"",""relation"":""located in""}",True,retrieve,structured,bridge,5,2,True
+5ab916e155429919ba4e23a4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Chiwetel Ejiofor"",""relation"":""birth date""}",True,retrieve,structured,bridge,5,1,True
+5a713b325542994082a3e6b5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""India"",""relation"":""capital in 1632""}",True,retrieve,structured,bridge,5,1,True
+5a87c13f5542996e4f30890c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gianni Schicchi"",""relation"":""setting""}",True,retrieve,structured,bridge,5,0,True
+5a8843cd5542994846c1ce75,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""African buffalo bathing in Mwabvi Wildlife Reserve river""}",True,retrieve,dense,bridge,5,2,True
+5ab90d8955429916710eb0f1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""New Orleans Pelicans"",""relation"":""home arena""}",True,retrieve,structured,bridge,5,1,True
+5ae788fa55429952e35ea964,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Blues Traveler musical trademark""}",True,retrieve,dense,bridge,5,1,True
+5ae1925a554299492dc91b48,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Lady Charlotte Elliot"",""relation"":""birthplace""}",True,retrieve,structured,bridge,5,0,True
+5ae1443855429920d5234362,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""European theatre of World War II"",""relation"":""final major offensive""}",True,retrieve,structured,bridge,5,2,True
+5ac54c435542993e66e822d1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mike Gundy"",""relation"":""college football team""}",True,retrieve,structured,bridge,5,2,True
+5a7a77425542995eb53be83e,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Nick Carter (musician)"",""relation"":""number of solo albums released""}",True,retrieve,structured,entity,5,3,True
+5a7153d05542994082a3e7dc,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Nusretiye Mosque"", ""relation"":""Baroque style architecture""}",True,retrieve,structured,entity,5,2,True
+5ae361805542992e3233c3c9,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dennis Rodman"",""relation"":""last university attended""}",True,retrieve,structured,bridge,5,2,True
+5a72688c5542997f827839b2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Istanbul"",""relation"":""location""}",True,retrieve,structured,bridge,5,2,True
+5a7ce0ce554299452d57ba92,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""William McKinley"",""relation"":""US President who was assassinated""}",True,retrieve,structured,bridge,5,1,True
+5a83411655429966c78a6b5d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Johnny Pemberton"",""relation"":""NBC sitcom character appearance""}",True,retrieve,structured,bridge,5,1,True
+5a877dd65542993e715abf79,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Halldór Laxness"",""relation"":""nationality""}",True,retrieve,structured,entity,5,2,True
+5ab6087a554299110f2199be,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Korematsu v. United States"",""relation"":""U. S. citizen status""}",True,retrieve,structured,entity,5,2,True
+5adbd70c55429947ff173843,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Katharine Graham"",""relation"":""memoir title""}",True,retrieve,structured,bridge,5,2,True
+5a7796e05542992a6e59df0f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Huis Ten Bosch (theme park)"",""relation"":""country themed on""}",True,retrieve,structured,bridge,5,3,True
+5abc030e554299642a094bdc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Clement Attlee"",""relation"":""prime minister when""}",True,retrieve,structured,bridge,5,1,True
+5a7bb7f2554299042af8f7b6,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Cantonese slang term for Westerners""}",True,retrieve,dense,bridge,5,0,True
+5a8b3de95542997f31a41cc3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tian Tan Buddha"",""relation"":""built year""}",True,retrieve,structured,bridge,5,0,True
+5ab3bfd3554299233954ff99,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dirk Nowitzki"",""relation"":""former participant in Nike Hoop Summit""}",True,retrieve,structured,bridge,5,2,True
+5ab9b7d555429970cfb8eb7a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kyuhyun"",""relation"":""debut group and year""}",True,retrieve,structured,bridge,5,1,True
+5ab6bf6d55429953192ad372,yesno,"{""action"":""finish""}",True,finish,,entity,5,1,False
+5ae7cb9b5542994a481bbde2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Elizabeth Kekaaniau"",""relation"":""great grandfather""}",True,retrieve,structured,bridge,5,1,True
+5ab1d6545542997061209588,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Andrea Bocelli"",""relation"":""age when became blind""}",True,retrieve,structured,bridge,5,2,True
+5addcb215542997dc7907033,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Notorious B.I.G."",""relation"":""featured female artist in Nasty Girl""}",True,retrieve,structured,bridge,5,1,True
+5ae528ed5542993aec5ec16e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Revengers Tragedy"",""relation"":""film adaptation of the play starring Diana Quick as the Dutchess""}",True,retrieve,structured,bridge,5,0,True
+5a8c7ced5542995e66a4761c,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Josh Trank and Mike Valerio industry""}",True,retrieve,dense,bridge,5,2,True
+5a72f74a55429901807daf59,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Shaheed K. Woods"",""relation"":""notable film appearance""}",True,retrieve,structured,bridge,5,2,True
+5ae1d4e8554299234fd04312,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Clayton Watson"",""relation"":""birth date""}",True,retrieve,structured,bridge,5,1,True
+5a80aeef5542992097ad301a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Shins"",""relation"":""original drummer""}",True,retrieve,structured,bridge,5,0,True
+5a7f66f155429969796c1a33,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""SAS Braathens"",""relation"":""legal name countries""}",True,retrieve,structured,bridge,5,1,True
+5abbda84554299642a094b5b,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Saab JAS 39 Gripen flow velocity past boundary to local speed of sound ratio""}",True,retrieve,dense,bridge,5,2,True
+5abe3dc65542993f32c2a0c4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""KULR-TV"",""relation"":""virtual channel""}",True,retrieve,structured,bridge,5,1,True
+5ae489ab5542995ad6573d62,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mookie Blaylock"",""relation"":""teams played for""}",True,retrieve,structured,bridge,5,2,True
+5a7e1b7155429965cec5ea6c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Chrysler"",""relation"":""parent company""}",True,retrieve,structured,bridge,5,1,True
+5a8fae205542997ba9cb32ec,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Dylan Everett 2015 television show type""}",True,retrieve,dense,bridge,5,1,True
+5ae588cb55429960a22e0300,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Chaerophyllum or Cryptanthus found in various places across the world""}",True,retrieve,dense,entity,5,2,False
+5a75e62f5542992d0ec06013,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tropicana Hotel in Atlantic City"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5ac113e2554299294b21909a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Linda Eder"",""relation"":""Broadway debut lyrics written by""}",True,retrieve,structured,bridge,5,2,True
+5a82fe5055429966c78a6ad3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Azusa Pacific University"",""relation"":""affiliated religion""}",True,retrieve,structured,bridge,5,3,True
+5a7e05ba5542995f4f402392,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gay Byrne"",""relation"":""show hosted from 1962 until 1999""}",True,retrieve,structured,bridge,5,1,True
+5a7264ed5542990c210a411a,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Nazi Party slogan living space""}",True,retrieve,dense,bridge,5,2,True
+5a8ed10b5542995085b374a0,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""American horror film M. Night Shyamalan Olivia DeJonge starred in""}",True,retrieve,dense,bridge,5,2,True
+5add8f055542990dbb2f7e6d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rudolf Höss"",""relation"":""negotiations with owners""}",True,retrieve,structured,bridge,5,0,True
+5a86ab7755429960ec39b6bf,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Long John Silver's"",""relation"":""novel genre""}",True,retrieve,structured,bridge,5,1,True
+5a7a112a5542990783324e2b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mark Gaudet"",""relation"":""kind of musician""}",True,retrieve,structured,bridge,5,2,True
+5ab870ee5542990e739ec8f6,bridge,"{""action"":""finish""}",True,finish,,bridge,5,1,False
+5a8810485542997e5c09a590,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rotterdam The Hague Airport"",""relation"":""passenger traffic in 2016""}",True,retrieve,structured,bridge,5,1,True
+5a8208ee5542990a1d231f1e,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Sinclair Oil logo""}",True,retrieve,dense,bridge,5,3,True
+5a86399e5542994775f60733,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Deeyah Khan"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,1,True
+5a78e9a2554299148911f995,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tulsa"",""relation"":""stadium formerly known as Athletics Stadium""}",True,retrieve,structured,bridge,5,0,True
+5a84995d5542997b5ce3fee4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gainesville, Florida"",""relation"":""county seat""}",True,retrieve,structured,bridge,5,1,True
+5ab941c2554299743d22ea88,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""C. J. Cherryh"",""relation"":""pen name""}",True,retrieve,structured,bridge,5,2,True
+5a8e5f1f5542995a26add4d6,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sapsali"",""relation"":""believed to dispel ghosts and evil spirits""}",True,retrieve,structured,entity,5,2,True
+5abf1ad15542997ec76fd3c2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Lafayette"",""relation"":""visited historic home located at Enfield, Halifax County, North Carolina""}",True,retrieve,structured,bridge,5,2,True
+5ae5cf625542996de7b71a22,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Colt McCoy"",""relation"":""team""}",True,retrieve,structured,bridge,5,3,True
+5a7c8ae855429935c91b5207,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Alexander Borodin"",""relation"":""composition style""}",True,retrieve,structured,bridge,5,0,True
+5a87106555429960ec39b71f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ghosts of Mississippi"",""relation"":""director""}",True,retrieve,structured,bridge,5,3,True
+5a7f296f55429934daa2fd10,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Garrison Keillor radio show replacement year""}",True,retrieve,dense,bridge,5,1,True
+5ae14b5c55429920d52343aa,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Chris Weidman"",""relation"":""first win against champion in UFC""}",True,retrieve,structured,bridge,5,1,True
+5a88b3b4554299206df2b336,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gian Carlo Menotti"",""relation"":""other notable works""}",True,retrieve,structured,bridge,5,0,True
+5add67705542992ae4cec54f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rafael dos Anjos"",""relation"":""coach""}",True,retrieve,structured,bridge,5,2,True
+5a875fee5542996e4f3087ab,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Lysiloma vs Hydrocotyle umbellata species count""}",True,retrieve,dense,entity,5,1,False
+5ab2b630554299545a2cfa17,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gasland"",""relation"":""genre""}",True,retrieve,structured,entity,5,2,True
+5a851ba95542997175ce1f81,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dealey Plaza"",""relation"":""location""}",True,retrieve,structured,bridge,5,0,True
+5ae1d0e8554299234fd0430a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Guthred"",""relation"":""king of Northumbria elected by""}",True,retrieve,structured,bridge,5,1,True
+5ae1ebf95542997283cd22f2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Interstate 22"",""relation"":""follows US Route""}",True,retrieve,structured,bridge,5,1,True
+5a81d0515542990a1d231ed4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Flamingo Las Vegas"",""relation"":""location""}",True,retrieve,structured,bridge,5,2,True
+5ae35e8c5542990afbd1e120,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""anthropologist plaster casts Paul Freeman""}",True,retrieve,dense,bridge,5,1,True
+5a87ed5b5542994846c1cdfc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tales of Maj'Eyal"",""relation"":""type of license""}",True,retrieve,structured,bridge,5,2,True
+5abc41315542993a06baf8bb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Frida (2002 film)"",""relation"":""director""}",True,retrieve,structured,bridge,5,1,True
+5a7be1ab5542997c3ec972a9,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Charles Hoy Fort"",""relation"":""subject of magazine named after him""}",True,retrieve,structured,bridge,5,1,True
+5a840e395542992ef85e239d,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Frozen and The Straight Story"",""relation"":""genre""}",True,retrieve,structured,entity,5,1,True
+5ae8167b55429952e35eaa06,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Other Magpie"",""relation"":""1876 battle""}",True,retrieve,structured,bridge,5,1,True
+5a776a805542993735360269,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Big John Studd"",""relation"":""Disney movie""}",True,retrieve,structured,bridge,5,1,True
+5ab4b9f75542990594ba9ca4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Chris White"",""relation"":""song covered by""}",True,retrieve,structured,bridge,5,2,True
+5a78e3b955429974737f78f1,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Javier Frana"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5a851b0d5542997175ce1f7f,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dogo Cubano"",""relation"":""breed type""}",True,retrieve,structured,entity,5,2,True
+5a78b5f7554299148911f95b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Spawn"",""relation"":""creator""}",True,retrieve,structured,bridge,5,1,True
+5ab4304a55429942dd415ec5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Josef Mengele"",""relation"":""where he fled in real life""}",True,retrieve,structured,bridge,5,1,True
+5a72dcb45542992359bc31af,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rex Maughan"",""relation"":""company acquired""}",True,retrieve,structured,bridge,5,1,True
+5a7e0ed25542991319bc9424,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Simpsons"",""relation"":""episode 249 air date""}",True,retrieve,structured,bridge,5,1,True
+5ab9e477554299232ef4a25d,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Woolworth Building"",""relation"":""construction start year""}",True,retrieve,structured,entity,5,2,True
+5ab900045542991b5579f0c0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Libuše"",""relation"":""setting of first US performance""}",True,retrieve,structured,bridge,5,1,True
+5ab6e848554299710c8d1faa,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""George Gamow"",""relation"":""death year""}",True,retrieve,structured,bridge,5,1,True
+5a7dc2495542997cc2c4749a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Julian Bolling"",""relation"":""competition held in Kathmandu, Nepal in 1984""}",True,retrieve,structured,bridge,5,1,True
+5a84e9d35542994c784dda84,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Xherdan Shaqiri"",""relation"":""national team""}",True,retrieve,structured,bridge,5,2,True
+5a7cfea2554299452d57babe,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Life After People"",""relation"":""air date""}",True,retrieve,structured,entity,5,3,True
+5ae497f15542995ad6573db8,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sean Connor"",""relation"":""NIFL Premier Intermediate League team played for""}",True,retrieve,structured,bridge,5,0,True
+5ae2133e554299495565d9e3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jenn Brown"",""relation"":""replacement on American Ninja Warrior""}",True,retrieve,structured,bridge,5,1,True
+5abfe1115542997d64295909,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""paranormal folklore phenomenon""}",True,retrieve,dense,bridge,5,1,True
+5a8ce55f554299441c6b9f62,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tinted Windows"",""relation"":""first performance city""}",True,retrieve,structured,bridge,5,2,True
+5a7c47c35542990527d55481,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Army &amp; Navy Stores (United Kingdom)"",""relation"":""acquiring group in the 1970s""}",True,retrieve,structured,bridge,5,1,True
+5ab4107a554299753aec5a2f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jennifer Jayne"",""relation"":""birth year""}",True,retrieve,structured,bridge,5,1,True
+5a774e415542994aec3b7280,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rob Marciano"",""relation"":""meteorologist who replaced""}",True,retrieve,structured,bridge,5,1,True
+5abdf06355429976d4830a2d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ancient Egyptian religion"",""relation"":""concept of weighing the heart""}",True,retrieve,structured,bridge,5,0,True
+5a8ac4dd5542992d82986f76,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Barnoldswick"",""relation"":""location""}",True,retrieve,structured,bridge,5,2,True
+5a8f503c5542992414482a34,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jeffrey Archer"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,1,True
+5a8ec55f5542995a26add50c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""State Route 160"",""relation"":""height at which it starts""}",True,retrieve,structured,bridge,5,2,True
+5ae1338d55429901ffe4ade1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Absinthe"",""relation"":""historical literature name""}",True,retrieve,structured,bridge,5,1,True
+5a7bea3d5542996dd594b847,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sean Maguire"",""relation"":""replaced by""}",True,retrieve,structured,bridge,5,3,True
+5a7f567e5542992097ad2f22,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Honda K series engine"",""relation"":""introduction year""}",True,retrieve,structured,entity,5,2,True
+5ac26ac15542992f1f2b38bc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Beneath (2007 film)"",relation"":""dedication""}",False,,,bridge,5,1,False
+5adbcc085542996e6852523c,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Hawaiian Cottage foods served""}",True,retrieve,dense,bridge,5,1,True
+5ae531695542990ba0bbb1fb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Steve Spurrier"",""relation"":""birth year""}",True,retrieve,structured,bridge,5,1,True
+5ac2cb09554299657fa29066,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Travis Cortez Mays"",""relation"":""team competing in Big 12 Conference""}",True,retrieve,structured,bridge,5,1,True
+5a82817555429954d2e2eb5a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Naked Killer"",""relation"":""sequel""}",True,retrieve,structured,bridge,5,3,True
+5ae34b275542992e3233c371,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""David Hersey Tony Award""}",True,retrieve,dense,bridge,5,1,True
+5a74f5155542993748c89750,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Royal Oak Mines"",""relation"":""operated mine""}",True,retrieve,structured,entity,5,3,True
+5add0f635542994ed6169c56,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Man from Snowy River II"",""relation"":""filming location""}",True,retrieve,structured,entity,5,3,True
+5ab4428c5542990594ba9bda,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""P.O.D."",""relation"":""number of band members""}",True,retrieve,structured,entity,5,3,True
+5a721a7655429971e9dc9271,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Christopher Rich and Steve Howey show""}",True,retrieve,dense,bridge,5,0,True
+5ae532365542992663a4f150,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Playford B Power Station"",""relation"":""permanent closure year by Australian operator""}",True,retrieve,structured,bridge,5,1,True
+5a72f1cf5542994cef4bc414,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Gary Oldman filmography""}",True,retrieve,dense,bridge,5,3,True
+5a749e1855429979e28829c3,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Emilio Sánchez"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5a8b051255429971feec460e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""politician"",relation:""airport named after""}",False,,,bridge,5,1,False
+5a7616755542992d0ec06028,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Henderson Point, Mississippi"",""relation"":""county seat""}",True,retrieve,structured,bridge,5,1,True
+5ac0fd56554299012d1db679,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gone Girl (film)"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5adde73f5542992200553b94,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Spider-Man"",""relation"":""comic book creator""}",True,retrieve,structured,bridge,5,1,True
+5ab506a05542990594ba9cd6,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Sonerila vs Scaevola species count""}",True,retrieve,dense,entity,5,2,False
+5a7f57a45542992097ad2f29,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Johan Henrik Deuntzer"",""relation"":""party before Radical Left""}",True,retrieve,structured,bridge,5,1,True
+5a8dee2455429917b4a5bce1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""James Franco"",""relation"":""other film acted in""}",True,retrieve,structured,bridge,5,1,True
+5a7cd7f055429909bec7683e,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Michelle Williams co-star school""}",True,retrieve,dense,bridge,5,0,True
+5a7cb8bc554299452d57b9be,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gaddafi Stadium"",""relation"":""capacity""}",True,retrieve,structured,bridge,5,2,True
+5ab9547755429970cfb8ea6c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Great Fire of London"",""relation"":""number of parish churches consumed""}",True,retrieve,structured,bridge,5,2,True
+5a8cfa2e554299585d9e378b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Alan Ford"",""relation"":""career before acting""}",True,retrieve,structured,bridge,5,2,True
+5ab67bd355429954757d32f2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Michael Strahan"",""relation"":""team""}",True,retrieve,structured,bridge,5,2,True
+5abecdf45542997719eab5d4,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""US route between Davenport and Sebring""}",True,retrieve,dense,bridge,5,1,True
+5a7e37095542995ed0d166d5,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Robert Z. Leonard"",""relation"":""birth year""}",True,retrieve,structured,entity,5,1,True
+5a8f18d555429918e830d189,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Lincoln to Grimsby A46 Junction city""}",True,retrieve,dense,bridge,5,2,True
+5a7b85ac5542997c3ec971ef,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Milo Parker 2014 movie alongside Gillian Anderson""}",True,retrieve,dense,bridge,5,1,True
+5ae617285542996de7b71b4c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Evan Thomas"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,1,True
+5ae7247b5542992ae0d163c1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Taylor Swift album Reputation"",""relation"":""release date""}",True,retrieve,structured,bridge,5,3,True
+5ae0ae4555429945ae959419,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""legendary aquatic creature perilous events floods storms shipwrecks drownings""}",True,retrieve,dense,bridge,5,2,True
+5ae306115542992decbdcdc4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Spam"", ""relation"":""event location and year""}",True,retrieve,structured,bridge,5,0,True
+5ade4fcc5542997c77adeded,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Pim Fortuyn"",""relation"":""party formed""}",True,retrieve,structured,bridge,5,1,True
+5abdd08d5542991f6610604c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ego the Living Planet"",""relation"":""portraying movie""}",True,retrieve,structured,bridge,5,1,True
+5a72abb95542992359bc3162,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cars 3"",""relation"":""genre""}",True,retrieve,structured,entity,5,3,True
+5a7f54665542992097ad2f1a,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Beijing two rivers""}",True,retrieve,dense,bridge,5,1,True
+5ae0bc185542993d6555ec29,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Penny Rae Bridges"",""relation"":""television sitcom co-star""}",True,retrieve,structured,bridge,5,2,True
+5a864d9e5542994775f6073d,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ulrich Walter"",""relation"":""nationality""}",True,retrieve,structured,entity,5,2,True
+5ae5b25d5542990ba0bbb2bb,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Christopher Guest Roman Karmen profession scope comparison""}",True,retrieve,dense,entity,5,3,False
+5ae5e62455429929b0807a07,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Giuseppe Verdi"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,2,True
+5ae0120155429925eb1afbfb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""My Boss, My Hero"",""relation"":""sequel film""}",True,retrieve,structured,bridge,5,2,True
+5abe87cb5542993f32c2a156,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Millennium Greens"",""relation"":""funding source""}",True,retrieve,structured,bridge,5,1,True
+5ae2b770554299495565db0f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""fortnightly published British journal of literary essays"",""relation"":""annual documentary film festival held month""}",True,retrieve,structured,bridge,5,1,True
+5a7af2a455429931da12c998,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""third most populated county in Florida near major U.S. city""}",True,retrieve,dense,bridge,5,3,True
+5a7af23a55429931da12c994,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Ashley Tisdale mainstream success show""}",True,retrieve,dense,bridge,5,1,True
+5ab8634e5542990e739ec8de,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Eugene Fama and K. G. French"",""relation"":""finding regarding value premium existence""}",True,retrieve,structured,bridge,5,1,True
+5a8836445542997e5c09a5a5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""City University, Malaysia"",""relation"":""public or private""}",True,retrieve,structured,bridge,5,1,True
+5ae127c9554299422ee99612,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Fighting Cock"",""relation"":""Kentucky county produced in""}",True,retrieve,structured,bridge,5,1,True
+5ac194db55429964131be23a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Albert, Duke of Prussia"",""relation"":""official religion""}",True,retrieve,structured,bridge,5,2,True
+5ab8eabb5542991b5579f03d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Frank Blake"",""relation"":""longtime protégé's company""}",True,retrieve,structured,bridge,5,1,True
+5ab234c65542993be8fa98c6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Armie Hammer"",""relation"":""film directed by""}",True,retrieve,structured,bridge,5,0,True
+5ae524415542992663a4f121,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Brock Boeser"",""relation"":""city of birth""}",True,retrieve,structured,bridge,5,2,True
+5a7e42df5542994959419954,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""athlete treated by Mariana Kovacevic""}",True,retrieve,dense,bridge,5,2,True
+5abffc0d5542990832d3a1e2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Harry S Truman"",""relation"":""instrument of war used""}",True,retrieve,structured,bridge,5,1,True
+5ae6914755429908198fa627,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Iron Mike Productions"",""relation"":""founding month""}",True,retrieve,structured,bridge,5,1,True
+5ae78f3b554299540e5a5608,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Supergirl (TV series)"",""relation"":""original network""}",True,retrieve,structured,bridge,5,1,True
+5a8b46925542995d1e6f133c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""John Conlee"",""relation"":""birth year""}",True,retrieve,structured,bridge,5,1,True
+5ab4f7fc5542991779162d43,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kete Krachi"",""relation"":""region""}",True,retrieve,structured,bridge,4,0,True
+5abd13b655429924427fceea,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jack White"",""relation"":""debut solo album release year""}",True,retrieve,structured,bridge,5,0,True
+5adf37a95542995ec70e8f97,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Virginia Commonwealth University"",""relation"":""founding year""}",True,retrieve,structured,bridge,5,3,True
+5a78e86f55429974737f78fb,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""unique calendar system in Japan emphasis""}",True,retrieve,dense,bridge,5,3,True
+5a807ceb554299485f598616,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Steve Coogan"",""relation"":""voice artist for Splitting Image""}",True,retrieve,structured,bridge,5,1,True
+5a8c493e554299653c1aa020,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""John Ruskin album name removal""}",True,retrieve,dense,bridge,5,0,True
+5a75404a55429916b01642be,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hall of Languages, Syracuse University"",""relation"":""associated fictional household""}",True,retrieve,structured,bridge,5,2,True
+5a81108855429926c1cdace2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Seoul"",""relation"":""global rank by population""}",True,retrieve,structured,bridge,5,1,True
+5ae340a85542994393b9e668,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Gabriel Barbosa"",""relation"":""football club location""}",True,retrieve,structured,bridge,5,1,True
+5a8d0be85542994ba4e3dbb2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Maryland Jockey Club"",""relation"":""operates race track in the largest municipality in which Maryland county""}",True,retrieve,structured,bridge,5,1,True
+5add43335542995b365faae1,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""North-West Derby term used""}",True,retrieve,dense,bridge,5,2,True
+5ae4d8475542993aec5ec0e0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Plácido Domingo"",""relation"":""opera written by whom based on a play by William Shakespeare""}",True,retrieve,structured,bridge,5,0,True
+5ab5c263554299488d4d9a18,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""country participated in previous Baltic Cup competitions refrained from 1991""}",True,retrieve,dense,bridge,5,1,True
+5a74a26a55429979e28829d6,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Paul Hindemith"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5a8d841955429941ae14dfe6,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Jaeden Lieberher Chris Messina Eve Hewson""}",True,retrieve,dense,bridge,5,2,True
+5a809e9f5542996402f6a5b1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Slipknot"",""relation"":""formed year""}",True,retrieve,structured,bridge,5,0,True
+5ac2d85e55429921a00ab06b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Heather Penney"",""relation"":""crash location of hijacked plane""}",True,retrieve,structured,bridge,5,2,True
+5a8319b255429940e5e1a960,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Danny Elfman"",""relation"":""compositions""}",True,retrieve,structured,bridge,5,0,True
+5a7aa0a55542990198eaf165,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sathish Kalathil"",""relation"":""birth year""}",True,retrieve,structured,entity,5,1,True
+5ab9ddef5542994dbf019875,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Eve Beglarian"",""relation"":""nationality""}",True,retrieve,structured,entity,5,2,True
+5ae157ed5542990adbacf75d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jeremy Lloyd"",""relation"":""death year""}",True,retrieve,structured,bridge,5,0,True
+5a8555ea5542992a431d1b07,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Jonathan Glazer film with the letter B in it Lujon""}",True,retrieve,dense,bridge,5,0,True
+5ae141a65542997b2ef7d18a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Wing Chun"",""relation"":""type of fighting""}",True,retrieve,structured,bridge,5,1,True
+5ae4a1ef55429970de88d9e7,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ronald Koeman"",""relation"":""born""}",True,retrieve,structured,bridge,5,1,True
+5ab90e9755429934fafe6e51,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""John le Carré"",""relation"":""novelist""}",True,retrieve,structured,entity,5,2,True
+5a8e3ea95542995a26add48d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Adriana Trigiani"",""relation"":""based in New York city""}",True,retrieve,structured,bridge,5,1,True
+5ac2f34455429921a00ab0b6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Bill Daly"",""relation"":""alma mater""}",True,retrieve,structured,bridge,5,2,True
+5a7344e95542991f9a20c6ce,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""song number 4 on charts when Dead and Gone was number 1""}",True,retrieve,dense,bridge,5,0,True
+5a7b1c6b55429931da12c9ca,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""number of bands Johnny Edwards and Ian Anderson joined""}",True,retrieve,dense,bridge,5,1,True
+5ab341f755429969a97a8114,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mary Poppins Disney ride"",""relation"":""debut year""}",True,retrieve,structured,bridge,5,1,True
+5a8b50475542997f31a41cd4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Wong Shun Leung"",""relation"":""tournament won multiple times""}",True,retrieve,structured,bridge,5,2,True
+5a8cddd1554299441c6b9f3a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""X-Large"",""relation"":""countries with stores""}",True,retrieve,structured,bridge,5,1,True
+5a88f7855542993b751ca8da,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Nicholas Cage Cher movie release year""}",True,retrieve,dense,bridge,5,2,True
+5ab90d2755429916710eb0f0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Venture Bros."",""relation"":""creator""}",True,retrieve,structured,bridge,5,1,True
+5a7300b85542994cef4bc41a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Astrosat"",""relation"":""space agency""}",True,retrieve,structured,bridge,5,2,True
+5ae7f56e5542993210983fd1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Harry Potter"",""relation"":""author of the series""}",True,retrieve,structured,bridge,5,1,True
+5a7562045542992db947364f,comparison,"{""action"":""finish""}",True,finish,,entity,5,2,False
+5adda7585542997dc790700c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Bridge to Terabithia (1985 film)"",""relation"":""location shot""}",True,retrieve,structured,bridge,5,2,True
+5ab4314955429942dd415ecd,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cannon Mountain"",""relation"":""height""}",True,retrieve,structured,bridge,5,1,True
+5a81a2705542990a1d231e30,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Wynantskill, New York"",""relation"":""location""}",True,retrieve,structured,entity,5,1,True
+5ae291bb5542996483e649f6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hachette Filipacchi Media U.S."",""relation"":""publishing years""}",True,retrieve,structured,bridge,5,2,True
+5ab207f65542993be8fa98b8,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Harris Museum"",""relation"":""location""}",True,retrieve,structured,bridge,5,2,True
+5ae152a65542990adbacf74f,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""James Dashner novel published in 2010""}",True,retrieve,dense,bridge,5,3,True
+5a739ef955429978a71e904b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""OK Mozart Festival"",""relation"":""held in""}",True,retrieve,structured,bridge,5,1,True
+5ab2b61d5542991669774065,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Harrison Ford"",""relation"":""other films played""}",True,retrieve,structured,bridge,5,2,True
+5a88fc4255429938390d4019,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""upcoming comedy film directed by Kevin Tent release date""}",True,retrieve,dense,bridge,5,0,True
+5ae2c416554299492dc91c67,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jaleel White"",""relation"":""birth date""}",True,retrieve,structured,bridge,5,1,True
+5a7a51b95542990783324f0f,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Liam Cunningham"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5ae3006c55429928c423959f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rihanna"",""relation"":""birthplace""}",True,retrieve,structured,bridge,5,1,True
+5a74122f55429929fddd83da,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Boys Like Girls Martin Johnson Taylor Swift collaboration""}",True,retrieve,dense,bridge,5,0,True
+5a81711455429938b614233e,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cooking Light"",""relation"":""magazine type""}",True,retrieve,structured,entity,5,2,True
+5ae1e4095542997283cd22bf,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""American black bear"",""relation"":""genus and species""}",True,retrieve,structured,bridge,5,2,True
+5a8c6d4e5542996e8ac88aa6,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""South Africa"",""relation"":""capital city""}",True,retrieve,structured,entity,5,2,True
+5abf11d45542997719eab660,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Future Shop"",""relation"":""country of origin""}",True,retrieve,structured,bridge,5,1,True
+5ac11201554299294b21908c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ron Teachworth"",""relation"":""hometown""}",True,retrieve,structured,bridge,5,1,True
+5ade063d5542995b365fabcd,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Major League Soccer"",""relation"":""number of teams""}",True,retrieve,structured,bridge,5,3,True
+5ab3a83d5542992ade7c6e08,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Andrew Anglin"",""relation"":""production site edited""}",True,retrieve,structured,bridge,5,0,True
+5a79b525554299029c4b5f67,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Grupo Aymara traditional performing""}",True,retrieve,dense,bridge,5,2,True
+5a8b77705542995d1e6f13aa,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Emma Willmann comedy show broadcasting company""}",True,retrieve,dense,bridge,5,2,True
+5a8aeadc55429950cd6afbe0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kim Hyang-gi"",""relation"":""film released in 2010""}",True,retrieve,structured,bridge,5,2,True
+5abd0296554299114383a1d1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Douglas D. Scott"",""relation"":""battle year""}",True,retrieve,structured,bridge,5,1,True
+5ae4d0ff55429913cc204511,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Smashing Pumpkins"",""relation"":""origin location""}",True,retrieve,structured,entity,5,2,True
+5ac07fff554299294b219006,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Simon Aspelin"",""relation"":""sport""}",True,retrieve,structured,bridge,5,2,True
+5ab741005542992aa3b8c800,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dan Hurley"",""relation"":""brother of head coach of Arizona State's men's basketball team""}",True,retrieve,structured,bridge,5,2,True
+5abe4a365542993f32c2a0dc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Chicco"",""relation"":""number of countries present""}",True,retrieve,structured,bridge,5,1,True
+5ab6cebd55429954757d3378,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""whaling in Australia and Right whale common act""}",True,retrieve,dense,bridge,5,2,True
+5abc219655429959677d6a1d,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Garth Ennis comic book written""}",True,retrieve,dense,bridge,5,1,True
+5ac546975542993e66e8229a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rochdale Society of Equitables"",""relation"":""formation year""}",True,retrieve,structured,bridge,5,0,True
+5adf4da15542995534e8c780,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Philip Cortez"",""relation"":""party affiliation""}",True,retrieve,structured,entity,5,3,True
+5a7f1d3c5542993067513639,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""European based oil giant"",""relation"":""bought commodities trading arm of J.P. Morgan in 2014""}",True,retrieve,structured,bridge,5,1,True
+5ae3c71f5542991a06ce9a22,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Argentina"",""relation"":""area comprising provinces Misiones, Entre Ríos and Corrientes""}",True,retrieve,structured,bridge,5,1,True
+5a7e32905542991319bc943b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jennifer Jones (curler)"",""relation"":""event at Sochi Winter Olympics""}",True,retrieve,structured,bridge,5,1,True
+5a75462d5542996c70cfaed3,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kwok Kin Pong"",""relation"":""birth year""}",True,retrieve,structured,entity,5,3,True
+5a8effb55542997ba9cb317f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""David Walliams"",""relation"":""partnership with""}",True,retrieve,structured,bridge,5,2,True
+5abec66b5542997ec76fd360,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Josef Veltjens"",""relation"":""served as personal emissary to""}",True,retrieve,structured,bridge,5,1,True
+5a9030ef5542995651fb50e4,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mike Reid (singer)"",""relation"":""former sport played""}",True,retrieve,structured,bridge,5,1,True
+5a762cf0554299109176e6a4,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Bertalan Farkas"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5ade1c9e55429939a52fe822,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Haitian Revolution"",""relation"":""location""}",True,retrieve,structured,bridge,5,3,True
+5abb1e1b5542992ccd8e7f19,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""José Saramago and Ivo Andrić"",""relation"":""award in Literature""}",True,retrieve,structured,bridge,5,3,True
+5a791ce955429974737f798e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Brisbane"",""relation"":""province""}",True,retrieve,structured,bridge,5,3,True
+5ae67dba55429908198fa5f0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Southaven, Mississippi"",""relation"":""population in 2010""}",True,retrieve,structured,bridge,5,2,True
+5a7ef6b35542994959419a94,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Giorgio Pini"",""relation"":""birth region""}",True,retrieve,structured,bridge,5,1,True
+5ae5e8dc554299546bf82fbe,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hakim Jamal"",""relation"":""name adopted by""}",True,retrieve,structured,bridge,5,0,True
+5a89bbb05542992e4fca83a3,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Nick Offerman November appearance""}",True,retrieve,dense,bridge,5,1,True
+5adcf8155542990d50227d6a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Maria Brink"",""relation"":""band""}",True,retrieve,structured,bridge,5,1,True
+5a74feb75542996c70cfae6d,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ibn Tufail"",""relation"":""development of astronomical physics independent from natural philosophy""}",True,retrieve,structured,entity,5,2,True
+5ae32e125542991a06ce9946,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kirton in the Boston district of Lincolnshire, England"",""relation"":""population according to the 2001 census""}",True,retrieve,structured,bridge,5,1,True
+5a8242c155429940e5e1a81d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Leo Strauss"",""relation"":""birth place""}",True,retrieve,structured,bridge,5,1,True
+5ab2acbc55429929539467d2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Laysan"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5abd7d0c55429924427fd010,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""musicologist"",""relation"":""analysis of""}",True,retrieve,structured,bridge,5,1,True
+5ae6860e5542991bbc976112,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Émilie du Châtelet"",""relation"":""contribution to basic laws of physics""}",True,retrieve,structured,bridge,5,1,True
+5a849cc95542997175ce1efa,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Brian Mannal"",""relation"":""convenes in city""}",True,retrieve,structured,bridge,5,1,True
+5ac1a04e5542991316484b63,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jim McBride"",""relation"":""nationality""}",True,retrieve,structured,entity,5,3,True
+5ade7a435542997c77adee3a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mountbatten-Windsor"",""relation"":""European dynasty resulting in family""}",True,retrieve,structured,bridge,5,1,True
+5a865e8a55429960ec39b67a,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""3OH!3"",""relation"":""number of members""}",True,retrieve,structured,entity,5,1,True
+5adc0e0355429944faac2404,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Christian Whitehead project lead side-scrolling platform game""}",True,retrieve,dense,bridge,5,1,True
+5a80ecea55429938b6142254,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jin Yi-han"",""relation"":""first acting role""}",True,retrieve,structured,bridge,5,1,True
+5ae7cea355429952e35ea9c1,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Joe Swanberg actor name""}",True,retrieve,dense,bridge,5,0,True
+5a77a44d5542997042120aba,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Salisbury, Nassau County, New York"",""relation"":""located in""}",True,retrieve,structured,bridge,5,1,True
+5a775f8a5542994aec3b72ba,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""American singer-songwriter award Best Female Video 2009""}",True,retrieve,dense,bridge,5,1,True
+5a80870d5542992bc0c4a752,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Matt Winer"",""relation"":""employer""}",True,retrieve,structured,bridge,5,2,True
+5ae4d7fc5542990ba0bbb16f,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Stephen R. Donaldson"",""relation"":""genre""}",True,retrieve,structured,entity,5,2,True
+5abe765a55429976d4830b1f,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Angelique Kerber vs Amélie Mauresmo olympic medals""}",True,retrieve,dense,entity,5,3,False
+5a84f5195542994c784dda9d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ron Dermer"",""relation"":""current position""}",True,retrieve,structured,bridge,5,1,True
+5ab431e65542991751b4d6e2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Oregon Territory"",""relation"":""existence end date""}",True,retrieve,structured,bridge,5,1,True
+5ae71f06554299572ea54708,bridge,"{""action"":""finish""}",True,finish,,bridge,5,1,False
+5abdce1b5542993062266cfe,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""University of Minnesota"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5a8c5eca554299240d9c213d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""C.J. Segerstrom & Sons"", ""relation"":""anchor stores""}",True,retrieve,structured,bridge,5,3,True
+5a8c8f24554299653c1aa0ba,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""World War II"",""relation"":""conflict involving the Bataan Death March""}",True,retrieve,structured,bridge,5,3,True
+5ab972485542996be20204f6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""John Ross (Cherokee chief)"",""relation"":""birth year""}",True,retrieve,structured,bridge,5,1,True
+5a778a8e5542992a6e59deca,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""William Fichtner numerous films""}",True,retrieve,dense,bridge,5,0,True
+5ab285d1554299449642c8dd,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Monroe Regional Airport and Deadhorse Airport"",""relation"":""country""}",True,retrieve,structured,bridge,5,2,True
+5a78e49855429974737f78f3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Yankee Candle"",""relation"":""number of small-box format stores""}",True,retrieve,structured,bridge,5,2,True
+5a72b3335542994cef4bc3dc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Home Rule League"",""relation"":""party campaigned for the Irish Home Rule Movement""}",True,retrieve,structured,bridge,5,1,True
+5a82bc7455429940e5e1a926,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Nicolas Cage"",""relation"":""1993 movie""}",True,retrieve,structured,bridge,5,0,True
+5a77b0395542997042120ae1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jessica Lange"",""relation"":""birth date""}",True,retrieve,structured,bridge,5,2,True
+5a90b6985542990a984936c2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Emily Blunt"",""relation"":""professional debut play""}",True,retrieve,structured,bridge,5,1,True
+5a8a833855429970aeb702fe,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Treasure Island Hotel and Casino"",""relation"":""number of rooms""}",True,retrieve,structured,bridge,5,1,True
+5a7fd95d5542992e7d278dc5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Wagner Moura"",""relation"":""award nomination for playing the lead role of The King of Cocaine""}",True,retrieve,structured,bridge,5,0,True
+5ab1e36d554299449642c7f9,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Northwestern University"",""relation"":""school type""}",True,retrieve,structured,entity,5,2,True
+5adfff0755429925eb1afbce,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Groom Lake"",""relation"":""location 25 miles south""}",True,retrieve,structured,bridge,5,2,True
+5ab5e024554299494045f097,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Joss Whedon"",""relation"":""nationality""}",True,retrieve,structured,entity,5,2,True
+5abfa2255542993fe9a41e18,yesno,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Will Durant Margaret Mitchell philosophical writers""}",True,retrieve,dense,entity,5,0,False
+5a810506554299260e20a202,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dave Malloy"",""relation"":""birth date""}",True,retrieve,structured,bridge,5,1,True
+5a71231a5542994082a3e5c4,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""deciduous tree called 'pesco' in Italian edible fruit""}",True,retrieve,dense,bridge,5,0,True
+5a71717d5542994082a3e834,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Amber Benson"",""relation"":""other notable roles""}",True,retrieve,structured,bridge,5,0,True
+5ab707d65542991d32223761,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tim Murphy"",""relation"":""represented district""}",True,retrieve,structured,bridge,5,1,True
+5a74adb455429916b01641c6,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Ladder (magazine)"",""relation"":""first publication year""}",True,retrieve,structured,entity,5,0,True
+5abe34095542993f32c2a088,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Shire of Flinders (Victoria)"",""relation"":""existence duration""}",True,retrieve,structured,bridge,5,2,True
+5ab28c89554299340b525513,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Karl Hermann Frank"",""relation"":""rank held until April 1942""}",True,retrieve,structured,bridge,5,1,True
+5ab626d555429953192ad279,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rocky Mount, North Carolina"",""relation"":""location of nearby city 8 miles west""}",True,retrieve,structured,bridge,5,1,True
+5ab3589455429976abd1bc93,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""helical path in roller coaster""}",True,retrieve,dense,bridge,5,2,True
+5a7cc59c55429909bec767fb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Luke Air Force Base"",""relation"":""distance from Phoenix, Arizona""}",True,retrieve,structured,bridge,5,1,True
+5ab827a555429934fafe6cf5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Eddie Edwards"",""relation"":""events finished last in""}",True,retrieve,structured,bridge,5,1,True
+5a8af1e255429950cd6afc28,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Trent Alexander-Arnold"",""relation"":""niece of a former footballer born in the same place as where he plays""}",True,retrieve,structured,bridge,5,0,True
+5ac11ee45542997d64295a7d,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""black and white film directed by Charles H. Ferguson""}",True,retrieve,dense,entity,5,0,False
+5ae520315542993aec5ec152,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Liz Rose"",""relation"":""co-writing artist""}",True,retrieve,structured,bridge,5,3,True
+5a8f68795542992414482ab5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""EXO"",""relation"":""member starring in The Underdog""}",True,retrieve,structured,bridge,5,1,True
+5ae37e525542992e3233c42d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Antoninus Pius"",""relation"":""reign period""}",True,retrieve,structured,bridge,5,0,True
+5ab849d955429916710eb017,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hundred Days Offensive"",""relation"":""ending date""}",True,retrieve,structured,bridge,5,1,True
+5ade51515542992fa25da745,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rudolf Hess"",""relation"":""reason for leaving position in 1941""}",True,retrieve,structured,bridge,5,2,True
+5ade02d05542997545bbbe0d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Joe Heck"",""relation"":""branch of the armed forces""}",True,retrieve,structured,bridge,5,1,True
+5ac41850554299194317390b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dissection"",""relation"":""place of formation""}",True,retrieve,structured,bridge,5,0,True
+5a727e1b5542991f9a20c497,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""song written by Taylor Swift optimistic lyrical message Yodel It!""}",True,retrieve,dense,bridge,5,0,True
+5a8d9de2554299068b959d62,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Leonty Magnitsky"",""relation"":""profession""}",True,retrieve,structured,bridge,5,3,True
+5a827ce155429940e5e1a8d7,comparison,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Kevin Ullyett Grand Slam titles won""}",True,retrieve,dense,entity,5,3,False
+5ae5415055429908b63265b7,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""New Rochelle"",""relation"":""Downtown section""}",True,retrieve,structured,bridge,5,1,True
+5ab5ec0a5542997d4ad1f250,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""BJ's Wholesale Club"",""relation"":""number of locations as of early 2008""}",True,retrieve,structured,bridge,5,1,True
+5ae20427554299234fd04397,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Long Island"",""relation"":""located in county""}",True,retrieve,structured,bridge,5,1,True
+5adcd7325542994d58a2f6f6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Richard Lugar"",""relation"":""year stopped serving as US senator""}",True,retrieve,structured,bridge,5,1,True
+5abace6b5542996cc5e49e99,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Che Guevara"",""relation"":""interviewer""}",True,retrieve,structured,bridge,5,2,True
+5ab64cfa55429953192ad2b7,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ellen Glasgow"",""relation"":""death year""}",True,retrieve,structured,entity,5,3,True
+5ae4bb1255429913cc2044e7,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Linzhou, Henan"",""relation"":""population""}",True,retrieve,structured,entity,5,2,True
+5abe2b0155429976d4830a83,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Max Hoffmann, Hindenburg, Ludendorff"",""relation"":""battle fought in""}",True,retrieve,structured,bridge,5,1,True
+5ae0d52e554299603e418469,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Barbara Niven"",""relation"":""2008 film director""}",True,retrieve,structured,bridge,5,1,True
+5abc9fb055429959677d6ac9,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tom Chambers (actor)"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,1,True
+5ac083b0554299294b21900d,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""rum and champagne""}",True,retrieve,dense,bridge,5,1,True
+5a8b3e985542995d1e6f131c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Focus Brands"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5a75f0ea5542994ccc91866c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Backford Cross"",""relation"":""major truck road located""}",True,retrieve,structured,bridge,5,1,True
+5a7c6b6655429935c91b519a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Richford, Vermont"",""relation"":""local government body""}",True,retrieve,structured,bridge,5,1,True
+5ab295eb554299194fa93412,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ernst Messerschmid"",""relation"":""ESA astronaut""}",True,retrieve,structured,entity,5,2,True
+5a7137dc5542994082a3e68a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kevin Durant"",""relation"":""award initiated following 1952-53 NBA season""}",True,retrieve,structured,bridge,5,1,True
+5a82d71555429966c78a6a94,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Negus Mine"",""relation"":""country""}",True,retrieve,structured,entity,5,2,True
+5abb7ea4554299642a094a96,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""High School (1968 film) or The Thorn in the Heart"",""relation"":""release year""}",True,retrieve,structured,bridge,5,3,True
+5a7f00b455429930675135f1,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Hells Angel member"",""relation"":""stabbed and beat attendant of 1969 counterculture-era rock concert in the United States""}",True,retrieve,structured,bridge,5,0,True
+5ae153915542990adbacf752,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""musician punk rock band member""}",True,retrieve,dense,bridge,5,3,True
+5a7bf3da5542996dd594b869,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Laurie Davidson"",""relation"":""show canceled date""}",True,retrieve,structured,bridge,5,2,True
+5abb4b4a5542993f40c73aea,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jonas Tilly"",""relation"":""university attended""}",True,retrieve,structured,bridge,5,1,True
+5ae1f2f3554299234fd0435a,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Spruce"",""relation"":""type of plant""}",True,retrieve,structured,entity,5,2,True
+5a8f0796554299458435d528,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Eielson Air Force Base"",""relation"":""location""}",True,retrieve,structured,bridge,5,3,True
+5ae81b895542997ec272770c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Princess Marie Cécile of Prussia"",""relation"":""maternal grandmother birth year""}",True,retrieve,structured,bridge,5,1,True
+5ae0f6f5554299422ee99583,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Van Morrison"",""relation"":""album release record label""}",True,retrieve,structured,bridge,5,2,True
+5a7c6d98554299683c1c6304,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""2011 film"", ""relation"":""inspired ABC television series""}",True,retrieve,structured,bridge,5,0,True
+5a83de04554299334474609f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Paul McCartney"",""relation"":""sound creation attempt""}",True,retrieve,structured,bridge,5,3,True
+5ab29c24554299449642c932,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Giuseppe Verdi"",""relation"":""type of composition""}",True,retrieve,structured,entity,5,2,True
+5ae20c245542997283cd2367,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Henna"",""relation"":""areas prepared""}",True,retrieve,structured,bridge,5,2,True
+5ac4efa85542991943173a04,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Genesee River"",""relation"":""states flowing through""}",True,retrieve,structured,entity,5,1,True
+5ac385f8554299741d48a279,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""USS Arizona Memorial"",""relation"":""designer""}",True,retrieve,structured,bridge,5,0,True
+5ab4355555429942dd415ee3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Vinessa Elizabeth Shaw"",""relation"":""film starring""}",True,retrieve,structured,bridge,5,1,True
+5add23d05542994734353871,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Austrian Pinscher Maremma Sheepdog primary duty""}",True,retrieve,dense,bridge,5,3,True
+5ab99a215542996be202056a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Edinburgh Castle"",""relation"":""location""}",True,retrieve,structured,bridge,5,1,True
+5add15d15542994ed6169c70,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""countries that opposed the Central Powers in the First World War"",""relation"":"" Socialist conferences held with""}",True,retrieve,structured,bridge,5,0,True
+5ae5d82f554299546bf82f9a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Edward Smith-Stanley, 14th Earl of Derby"",""relation"":""number of periods in office""}",True,retrieve,structured,bridge,5,1,True
+5ab29b07554299194fa93440,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Columbia, Maryland"",""relation"":""location features""}",True,retrieve,structured,bridge,5,0,True
+5a88bedb554299206df2b35a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""River Thames"",""relation"":""crossed by""}",True,retrieve,structured,bridge,5,2,True
+5abfd3ba5542994516f4550a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ross Case"",""relation"":""career-high singles ranking""}",True,retrieve,structured,bridge,5,1,True
+5a728b1c5542992359bc30e0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Shinee"",""relation"":""member who released first studio album She is""}",True,retrieve,structured,bridge,5,1,True
+5a806aca5542996402f6a503,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""characters akin to goblins added to Tilted Mill Entertainment video game 2009""}",True,retrieve,dense,bridge,5,1,True
+5ae4bbf05542995ad6573e32,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Brock Allen Turner"",""relation"":""judge of the verdict""}",True,retrieve,structured,bridge,5,0,True
+5a8638945542994775f6072d,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rhodotypos"",""relation"":""type""}",True,retrieve,structured,entity,5,1,True
+5ab3bcc55542992ade7c6e66,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Norm Coleman"",""relation"":""election won to become senator""}",True,retrieve,structured,bridge,5,1,True
+5ab7b0775542992aa3b8c83e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Harland and Wolff"",""relation"":""headquarters city""}",True,retrieve,structured,bridge,5,1,True
+5abd68b45542993062266c77,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Louis Zamperini"",""relation"":""Olympic event""}",True,retrieve,structured,bridge,5,1,True
+5ac2a399554299218029dada,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Atari"",""relation"":""cartridge-based development system programmer""}",True,retrieve,structured,bridge,5,0,True
+5a8f2fed55429918e830d1c7,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Bo Diddley and The Yardbirds common genre of music""}",True,retrieve,dense,bridge,5,2,True
+5a80abb65542996402f6a5df,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""University of Hawaii at Manoa"",""relation"":""affiliated athletic conference""}",True,retrieve,structured,bridge,5,1,True
+5a7fc8d05542992e7d278d86,bridge,"{""action"":""finish""}",True,finish,,bridge,5,2,False
+5a8f45ca5542997ba9cb320e,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""500 Years Later and Manson film type""}",True,retrieve,dense,bridge,5,2,True
+5a87aa135542996e4f3088b8,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cat Stevens"",""relation"":""nationality""}",True,retrieve,structured,bridge,5,1,True
+5ab29346554299545a2cf997,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Pontotoc County, Oklahoma"",""relation"":""CBS-affiliated station""}",True,retrieve,structured,bridge,5,0,True
+5ae789615542997ec2727695,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kam Heskin"",""relation"":""director of The Prince and Me 2: The Royal Wedding""}",True,retrieve,structured,bridge,5,1,True
+5ac45b58554299076e296dad,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Shanghai"",""relation"":""population""}",True,retrieve,structured,entity,5,2,True
+5ac43ddf5542995c82c4ad08,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""trap"",""relation"":""substance always in to prevent sewer gases""}",True,retrieve,structured,bridge,5,0,True
+5ae075455542993d6555eb59,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Manhattan"",""relation"":""location of 111 Murray Street""}",True,retrieve,structured,entity,5,2,True
+5a7350585542992359bc32f9,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Michael Bolton Everybody's Crazy genre""}",True,retrieve,dense,bridge,5,1,True
+5ae4b55455429913cc2044db,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Scott Eastwood Suicide Squad cast""}",True,retrieve,dense,bridge,5,2,True
+5a8494b15542991dd0999d35,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Allure"",""relation"":""founding year""}",True,retrieve,structured,entity,5,3,True
+5abf16965542993fe9a41dd3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Blackstone"",""relation"":""location""}",True,retrieve,structured,bridge,5,0,True
+5ae60426554299546bf83019,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""BraveStarr"",""relation"":""distributor""}",True,retrieve,structured,bridge,5,2,True
+5ae226755542996483e64906,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""LNW-80"",""relation"":""release year""}",True,retrieve,structured,entity,5,1,True
+5a809b575542996402f6a59c,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""former nose tackle ESPN College Football Friday Primetime announcer 2017""}",True,retrieve,dense,bridge,5,1,True
+5ae28058554299495565da90,bridge,"{""action"":""finish""}",True,finish,,bridge,5,1,False
+5ae7ff745542994a481bbe6e,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""track by Mike Oldfield released 12 April 1999""}",True,retrieve,dense,bridge,5,1,True
+5a77c74155429967ab105291,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Of Montreal"",""relation"":""nationality""}",True,retrieve,structured,entity,5,2,True
+5ab6c47e55429954757d3368,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""University of Oxford"",""relation"":""informal literary discussion group""}",True,retrieve,structured,bridge,5,2,True
+5a8a7d2b55429930ff3c0dfc,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ecballium"",""relation"":""family""}",True,retrieve,structured,entity,5,0,True
+5a7bbc59554299294a54aaa9,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Albert Costa"",""relation"":""age when began playing tennis""}",True,retrieve,structured,bridge,5,1,True
+5a89f58f5542992e4fca84af,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Carnforth railway station distance to nearest station""}",True,retrieve,dense,bridge,5,1,True
+5ae5db98554299546bf82fa6,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""combined total of Joey Graceffa YouTube channel views""}",True,retrieve,dense,bridge,5,2,True
+5ac160bb5542994d76dccdfb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sunset Publishing Corporation"",""relation"":""parent corporation""}",True,retrieve,structured,bridge,5,1,True
+5a7a33205542996a35c1712f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""New York – New Jersey Line War"",""relation"":""British proprietary colony""}",True,retrieve,structured,bridge,5,0,True
+5a89df265542992e4fca840d,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dick Smith Super-80 Computer"",""relation"":""development year""}",True,retrieve,structured,entity,5,3,True
+5ae3dfb05542992e3233c490,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""nine-time NBA All-Star Achilles tendon injury 1991–92""}",True,retrieve,dense,bridge,5,1,True
+5a837121554299123d8c2128,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kangpenqing"",""relation"":""location""}",True,retrieve,structured,bridge,5,2,True
+5a77b1a75542992a6e59df8d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""True Williams"",""relation"":""illustrated works by Bill Nye and George W. Peck""}",True,retrieve,structured,bridge,5,2,True
+5a7c0dab5542997c3ec972d2,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""1991 Ms. Olympia"",""relation"":""hosting organization""}",True,retrieve,structured,bridge,5,1,True
+5ade15f35542997545bbbe47,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Katherine Waterston"",""relation"":""birth year""}",True,retrieve,structured,bridge,5,2,True
+5ac5632e5542993e66e823d9,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Babes in Toyland"",""relation"":""type of work""}",True,retrieve,structured,entity,5,0,True
+5ab72b5c5542993667793f63,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Craig Kilborn"",""relation"":""country of origin""}",True,retrieve,structured,bridge,5,2,True
+5ae4c35c55429913cc2044fb,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Hugh Jackman Jake Gyllenhaal film 2007""}",True,retrieve,dense,bridge,5,0,True
+5a8284b555429954d2e2eb5f,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Tropicana Hotel number of rooms""}",True,retrieve,dense,bridge,5,1,True
+5a777ca855429949eeb29e6a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Walt Disney Feature Animation"",""relation"":""produced film""}",True,retrieve,structured,bridge,5,1,True
+5ae1dac95542997283cd229b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""United States Naval Special Warfare Development Group"",""relation"":""other names""}",True,retrieve,structured,bridge,5,2,True
+5a808f3f5542992097ad2ffd,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Empire Builder line"",""relation"":""part of which line""}",True,retrieve,structured,bridge,5,1,True
+5ac009bf5542997d642959a7,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Washington State University"",""relation"":""namesake""}",True,retrieve,structured,bridge,5,1,True
+5ae6a5d15542991bbc97615d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Inca road system"",""relation"":""length in miles""}",True,retrieve,structured,bridge,5,2,True
+5ab8111c5542991d3222382b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Oliver Cromwell"",""relation"":""Lord Protector of commonwealths""}",True,retrieve,structured,bridge,5,1,True
+5ab3c7df55429969a97a81be,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Shijiazhuang"",""relation"":""population size""}",True,retrieve,structured,entity,2,3,True
+5ae682c45542995703ce8b6f,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Avenged Sevenfold album low sales record company""}",True,retrieve,dense,bridge,5,1,True
+5a7b542455429927d897bf92,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Meriwether Lewis"",""relation"":""leader of the Lewis and Clark Expedition""}",True,retrieve,structured,bridge,5,2,True
+5ade00855542997dc7907118,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Joseph Papp"",""relation"":""theatrical program founded""}",True,retrieve,structured,bridge,5,1,True
+5adfd0d455429942ec259b4d,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Andy Williams"",""relation"":""album with song written by Charles Wesley""}",True,retrieve,structured,bridge,5,0,True
+5a7615fb5542992db9473727,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Carmen"",""relation"":""genre""}",True,retrieve,structured,bridge,5,2,True
+5a8747915542994775f607bb,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Eileen Atkins"",""relation"":""three-time Olivier Award winning""}",True,retrieve,structured,bridge,5,2,True
+5a8b34705542995d1e6f130d,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""European Iron Age silver work country of origin""}",True,retrieve,dense,bridge,5,1,True
+5ae7eb43554299540e5a5695,bridge,"{""action"":""finish""}",True,finish,,bridge,5,2,False
+5abb8a9b5542996cc5e4a016,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Bernard-Marie Koltès"",""relation"":""death year""}",True,retrieve,structured,entity,5,1,True
+5ab5ac345542992aa134a37f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Leipzig University"",""relation"":""founding""}",True,retrieve,structured,bridge,5,0,True
+5a80ddc555429938b6142224,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Stephen Sondheim"",""relation"":""Broadway production""}",True,retrieve,structured,bridge,5,2,True
+5ab7f7465542993667794071,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Saab 36"",""relation"":""type of engine""}",True,retrieve,structured,bridge,5,2,True
+5a8979f4554299669944a52e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Sela Ward"",""relation"":""middle name""}",True,retrieve,structured,bridge,5,1,True
+5a8bd2965542997f31a41dd1,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cleo"",""relation"":""founding country""}",True,retrieve,structured,entity,5,2,True
+5a8da2b05542994ba4e3dcdc,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Edvard Grieg"",""relation"":""era of composition""}",True,retrieve,structured,bridge,5,2,True
+5ac4f9db55429924173fb532,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""genus of plants""}",True,retrieve,dense,bridge,5,2,True
+5a8cee9b554299441c6b9f87,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Haier appliance company headquartered in Louisville, Kentucky"", ""relation"":""North American rights holder""}",True,retrieve,structured,bridge,5,0,True
+5adfad2b554299603e41835c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Arizona song"",""relation"":""writer""}",True,retrieve,structured,bridge,5,1,True
+5a8220db5542995ce29dccc1,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Richard Nixon"",""relation"":""secretary""}",True,retrieve,structured,entity,5,1,True
+5ab4774d5542991751b4d781,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Crash (card game)"",""relation"":""similar British card game with no betting""}",True,retrieve,structured,bridge,5,2,True
+5add56ad5542992200553abf,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""MGM Resorts International"",""relation"":""Chief Operating Officer resort in Biloxi, Mississippi""}",True,retrieve,structured,bridge,5,1,True
+5ab44ab25542991779162c58,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Camel Up and Outrage!""}",True,retrieve,dense,bridge,5,0,True
+5a8b057255429971feec4611,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""David Lightfoot"",""relation"":""film loosely based on the murders of tourists by Ivan Milat""}",True,retrieve,structured,bridge,5,1,True
+5ae4be5c5542995ad6573e3a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Johnny Russell"",""relation"":""song recorded""}",True,retrieve,structured,bridge,5,1,True
+5abaf4535542996cc5e49f35,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mike Gundy"",""relation"":""previous coaching position""}",True,retrieve,structured,bridge,5,1,True
+5adefcf15542995ec70e8f4c,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Juventus First Vice Captain"",""relation"":""position played""}",True,retrieve,structured,bridge,5,1,True
+5a883afc5542994846c1ce48,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Styx (band)"",""relation"":""city of origin""}",True,retrieve,structured,bridge,5,1,True
+5a721e0e55429971e9dc928d,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Duke University"",""relation"":""founding year""}",True,retrieve,structured,entity,5,3,True
+5ab66e1355429954757d32b2,yesno,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Sunset Strip and American Hardcore genres""}",True,retrieve,dense,entity,5,0,False
+5a7fa08d55429969796c1af7,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Leo Colovini"",""relation"":""created board game Drunter und Drüber""}",True,retrieve,structured,entity,5,1,True
+5ae8202255429952e35eaa3a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rei Kawakubo"",""relation"":""founded Japanese fashion label""}",True,retrieve,structured,bridge,5,0,True
+5ab57759554299637185c5a5,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Klemens von Metternich resignation forced by""}",True,retrieve,dense,bridge,5,1,True
+5ab96c93554299743d22eb63,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Dujiangyan City"",""relation"":""population""}",True,retrieve,structured,bridge,5,3,True
+5ae2d8fb55429928c42394fa,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Robins Air Force Base"",""relation"":""named after""}",True,retrieve,structured,bridge,5,2,True
+5ae2e61455429928c423953e,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""inspirational source behind Queen album name""}",True,retrieve,dense,bridge,5,1,True
+5ac0aa595542992a796ded5a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Luis Gianneo"",""relation"":""teacher of chief exponent of Argentine folk music""}",True,retrieve,structured,bridge,5,2,True
+5abcf46255429959677d6b6b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Malcolm McDowell"",""relation"":""place of birth""}",True,retrieve,structured,bridge,5,1,True
+5ac2ab9455429967731025f0,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Marwan Kenzari"",""relation"":""award won""}",True,retrieve,structured,bridge,5,1,True
+5a8f4c8d554299458435d5a3,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Scott Parkin vocal critic of corporation operations in how many countries""}",True,retrieve,dense,bridge,5,1,True
+5a7717635542994aec3b71e3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Kim Bass"",""relation"":""writer for American teen sitcom created by Kim Bass for Nickelodeon""}",True,retrieve,structured,bridge,5,1,True
+5a89019a5542995153361259,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Mazda"",""relation"":""country of origin""}",True,retrieve,structured,bridge,5,1,True
+5a849c135542992a431d1a7a,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Saint John, New Brunswick"",""relation"":""2016 population""}",True,retrieve,structured,bridge,5,1,True
+5addf3d65542990dbb2f7f0e,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Ballota"",""relation"":""evergreen status""}",True,retrieve,structured,entity,5,2,True
+5a802b595542995d8a8ddf51,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Operation Overlord"",""relation"":""first operation""}",True,retrieve,structured,bridge,5,1,True
+5a7e5ec25542991319bc947a,comparison,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""John Newcombe"",""relation"":""birth year""}",True,retrieve,structured,entity,5,2,True
+5a7dbc175542995ed0d1666b,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Russian Marxist revolutionary born in 1875"",""relation"":""part of the Vpered organization""}",True,retrieve,structured,bridge,5,1,True
+5abe953b5542993f32c2a170,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Chris Evans known for""}",True,retrieve,dense,bridge,5,2,True
+5a7521c55542993748c897c6,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Burwash Mine"",""relation"":""event in 1935""}",True,retrieve,structured,bridge,5,3,True
+5a8591715542994c784ddb27,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Cuba Gooding Jr."",""relation"":""breakthrough role""}",True,retrieve,structured,bridge,5,0,True
+5a82fcbd55429954d2e2ebe8,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tatiana Nikolayeva"",""relation"":""student""}",True,retrieve,structured,bridge,5,1,True
+5abce7d755429959677d6b3a,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Red Hot Chili Peppers formation city""}",True,retrieve,dense,bridge,5,1,True
+5ab9535a5542996be202047e,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Rick and Morty season 2"",""relation"":""number of episodes""}",True,retrieve,structured,bridge,5,2,True
+5ae1faf15542997f29b3c1e3,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Commercial Solvents Corporation"",""relation"":""founding year""}",True,retrieve,structured,bridge,5,1,True
+5a7f22005542993067513656,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Jon Hume"",""relation"":""band members""}",True,retrieve,structured,bridge,5,3,True
+5a8a231a55429930ff3c0cb4,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Canadian province bordered by New York and another US state""}",True,retrieve,dense,bridge,5,1,True
+5ae37d265542994393b9e6e7,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Tamara Ecclestone"",""relation"":""people featured on Wall of Fame""}",True,retrieve,structured,bridge,5,3,True
+5a8e83545542990e94052b28,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Julius Kahn"",""relation"":""place of upbringing""}",True,retrieve,structured,bridge,5,1,True
+5ac5188255429924173fb5a3,bridge,"{""action"":""retrieve"",""channel"":""dense"",""query"":""Bet365 number of employees""}",True,retrieve,dense,bridge,5,1,True
+5a7351785542994cef4bc539,yesno,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Atom Egoyan"",""relation"":""biggest commercial success""}",True,retrieve,structured,bridge,5,1,True
+5a74f63e5542993748c89758,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Don Bluth"",""relation"":""collaborator""}",True,retrieve,structured,bridge,5,1,True
+5a8a03245542992e4fca84d5,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Emma Bunton"",""relation"":""profession""}",True,retrieve,structured,bridge,5,2,True
+5abf8e135542990832d3a14f,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""Daniel Ricciardo"",""relation"":""team won race for""}",True,retrieve,structured,bridge,5,0,True
+5ab5d6155542997d4ad1f1fa,bridge,"{""action"":""retrieve"",""channel"":""structured"",""subject"":""The Moonglows"",""relation"":""band affiliation at Rock and Roll Hall of Fame induction""}",True,retrieve,structured,bridge,5,0,True
