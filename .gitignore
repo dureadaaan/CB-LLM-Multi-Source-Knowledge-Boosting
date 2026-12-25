@@ -10,4 +10,5 @@ cbllm_v3/
 hf_cache/
 .ipynb_checkpoints/
 __pycache__/
-.envDocs/
+.env
+Docs/
